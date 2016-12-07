@@ -1,0 +1,3 @@
+-el primero es cuando no se ha añadido nada al repositorio (no se le ha dado add)
+-el segundo es el working directory donde ya previamente se le ha dado add
+-el tercero es cuando ya se ha generado el log de commit osea que ya se tiene registro de los archivos
