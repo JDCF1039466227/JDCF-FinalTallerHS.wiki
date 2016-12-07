@@ -1,0 +1,1 @@
+Es una especie de arquitecto de software encargado de sincronizar todas las partes del desarrollo de software tanto en la parte de arquitectura , como de repositorios , en si es la integración completa del desarrollo de software.
